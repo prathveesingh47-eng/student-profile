@@ -1,0 +1,106 @@
+
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+header {
+    background-color: #173b67;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+nav {
+    background-color: #24558a;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* ID Selector */
+#course {
+    background-color: white;
+    border: 2px solid #24558a;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.course-box img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: 250px;
+    object-fit: cover;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* Class Selectors */
+.college-link {
+    display: inline-block;
+    background-color: #24558a;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.subjects, .admission, .semester {
+    background-color: white;
+    margin: 25px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #173b67;
+}
+
+li {
+    padding: 7px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #24558a;
+    color: white;
+}
+
+footer {
+    background-color: #173b67;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
